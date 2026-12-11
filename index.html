@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de solicitud de soporte</title>
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <section class="contenedor-formulario">
+            <form id="formulario" class="formulario" novalidate>
+                
+                <header class="formulario-titulo">
+                    <p class="subtitulo">SOLICITUD DE SOPORTE</p>
+                    <h1>Abre un nuevo ticket</h1>
+                </header>
+
+                <div class="cuerpo-formulario">
+                    <fieldset class="campo">
+                        <legend>¿Qué tipo de persona usuaria eres?</legend>
+                        <p class="texto-ayuda">Elige la opción que describe tu relación con la plataforma.</p>
+                        
+                        <label class="opcion-tarjeta">
+                            <input type="radio" name="perfil" value="cliente" required />
+                            Soy cliente<small>Busco contratar</small>
+                        </label>
+                        <label class="opcion-tarjeta">
+                            <input type="radio" name="perfil" value="trabajadore" required />
+                            Soy trabajadore<small>Ofrezco mis servicios</small></>
+                        </label>
+                    </fieldset>
+
+                    <div class="campo">
+                        <label for="email">¿A qué correo podemos responderte?</label>
+                        <input id="email" name="email" type="email" placeholder="nombre@ejemplo.com" required />
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo-ticket">¿Con qué tema necesitas ayuda?</label>
+                        <p class="texto-ayuda">Selecciona el tipo de ticket más parecido a tu consulta.</p>
+                        <select id="tipo-ticket" name="tipoTicket" required>
+                            <option value="">Selecciona un tipo de ticket</option>
+                            <optgroup label="Cuenta y acceso">
+                                <option value="acceso">No puedo acceder a mi cuenta</option>
+                                <option value="perfil">Necesito cambiar datos de mi perfil</option>
+                            </optgroup>
+                            <optgroup label="Trabajos y contrataciones">
+                                <option value="oferta">Problema con una oferta de trabajo</option>
+                                <option value="verOferta">No puedo ver las ofertas</option>
+                            </optgroup>
+                            <optgroup label="Seguridad y otros">
+                                <option value="conducta">Conducta inapropiada</option>
+                                <option value="otro">Otra consulta</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="tema">Resume tu consulta en una frase </label>
+                        <input id="tema" name="tema" type="text" maxlength="90" placeholder="Ej.: Me ha desaparecido una oferta" required />
+                    </div>
+
+                    <div class="campo">
+                        <label for="detalles">Explícanos qué ha ocurrido </label>
+                        <p class="texto-ayuda">Incluye los pasos seguidos y el resultado esperado.</p>
+                        <textarea id="detalles" name="detalles" rows="6" maxlength="1000" placeholder="Describe tu consulta con detalle…" required></textarea>
+                        <p class="contador"><span id="cuenta-caracteres">0</span>/1.000 caracteres</p>
+                    </div>
+
+                    <fieldset class="campo">
+                        <legend>Confirma que el ticket es seguro para enviar </legend>
+                        <p class="texto-ayuda">Nunca incluyas contraseñas ni datos bancarios completos.</p>
+                        <label class="opcion-tarjeta">
+                            <input id="confirma-segura" name="confSegura" type="checkbox" required />
+                            Confirmo que he revisado la información y no incluyo datos sensibles
+                        </label>
+                    </fieldset>
+
+                    <div class="campo">
+                        <label for="nombre">
+                            Nombre preferido para dirigirnos a usted
+                            <span class="etiqueta-opcional">Opcional</span>
+                        </label>
+                        <input id="nombre" name="nombre" type="text" placeholder="¿Cómo prefiere que le llamemos?" />
+                    </div>
+                </div>
+
+                <div class="formulario-botones">
+                    <button class="boton-secundario" type="reset">Cancelar</button>
+                    <button class="boton-primario" type="submit">Enviar ticket →</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

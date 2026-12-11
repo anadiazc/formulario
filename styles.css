@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FAF7Fb;
+  font-family: Arial, sans-serif;
+  color: #574B5C;
+}
+
+.contenedor-formulario {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #FFFFFF;
+  border: 1px solid #DED3E3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.formulario-titulo {
+    padding: 1.8rem 2rem;
+    background-color: #56335F;
+    color: #FFFFFF;
+    h1 {
+        margin: 0 0 0.5rem 0;
+        font-size: 1.6rem;
+        color: #FFFFFF;
+    }
+}
+
+.subtitulo {
+    margin: 0 0 0.3rem;
+    color: #FFCCD7;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.cuerpo-formulario {
+    padding: 1rem 2rem;
+}
+
+.campo {
+    margin: 0 0 1.5rem 0;
+    border: 0;
+    border-bottom: 1px solid #EEE7F0;
+    padding-bottom: 1.5rem;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+label, 
+legend {
+    display: block;
+    font-weight: bold;
+    color: #56335F;
+    margin-bottom: 0.4rem;
+    width: 100%;
+}
+
+.etiqueta-opcional {
+    display: block;
+    margin-left: auto;
+    width: max-content; /*esto hace q no se quede todo estirado*/
+    background-color: #988F99;
+    color: #22021BC9;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.6rem;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.texto-ayuda, 
+.contador {
+    color: #574B5C;
+    font-size: 0.85rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.contador {
+    text-align: right;
+    margin-top: 0.2rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #AA9CAE;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #574B5C;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #684270;
+    outline-offset: 2px;
+}
+
+.opcion-tarjeta {
+    display: block;
+    border: 1px solid #AA9CAE;
+    border-radius: 4px;
+
+    padding: 0.8rem;
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+    color: #574B5C;
+
+    
+    input {
+        margin-right: 0.5rem;
+    }
+
+    small {
+        display: block;
+        margin-top: 0.2rem;    
+        margin-left: 2rem;
+    }
+}
+
+select:hover {
+  cursor: pointer;
+}
+
+.formulario-botones {
+    padding: 1.5rem 2rem;
+    background-color: #F5F0F6;
+    text-align: right;
+}
+
+button {
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+    font-weight: bold;
+}
+
+.boton-primario {
+    background-color: #684270;
+    color: #FFFFFF;
+    border: 1px solid #56335F;
+}
+
+.boton-primario:hover {
+    background-color: #56335F;
+}
+
+.boton-secundario {
+    background-color: #FFFFFF;
+    color: #574B5C;
+    border: 1px solid #22021BC9;
+}
+
+/*esta parte es para los mensajes de error todo lo que me ha dicho la ia junto al js no me daba tiempo con el examen de php mañana*/
+.mensaje-error {
+  display: block;
+  margin-top: 0.4rem;
+  color: #7D2C50;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.formulario.error-intentado input:invalid,
+.formulario.error-intentado select:invalid,
+.formulario.error-intentado textarea:invalid {
+  border-color: #7D2C50;
+  background-color: #FFFFFF;
+  outline: 2px solid #7D2C50; 
+}
